@@ -16,19 +16,19 @@ Se ve mi nombre, las seis tarjetas de ejercicios y el estado inicial de las pref
 
 <img src="capturas/b-ej1-ej2.png" alt="Registro de eventos y teclas pulsadas" width="600">
 
-El registro muestra que asignar dos veces `.onclick` deja activo el último manejador, mientras que `addEventListener` conserva los dos. También aparecen `e.key`, `e.code` y el bloqueo de una tecla que no es cifra.
+Al pulsar el botón de `.onclick` solo queda activo el segundo manejador; `addEventListener` ejecuta los dos. La captura muestra también el registro de los cuatro botones y `e.key` y `e.code` al pulsar una tecla con Mayús. En el campo postal se ve el aviso cuando intento escribir una letra.
 
 ### c) Ejercicios 3 y 4: captura, burbujeo y delegación
 
 <img src="capturas/c-ej3-ej4.png" alt="Recorrido del clic y lista de ideas" width="600">
 
-Al pulsar en «interior» se ve el recorrido del clic y cómo se detiene en «medio». La lista permite añadir ideas, tacharlas y borrarlas con un manejador compartido.
+Al pulsar en «interior», la captura pasa de «exterior» a «medio» y luego a «interior»; el burbujeo vuelve desde «interior» por «medio» hacia «exterior». Con el interruptor activo, `stopPropagation()` en «medio» impide que el evento llegue a «exterior». `target` es la caja pulsada y `currentTarget` es la caja cuyo manejador se está ejecutando. La lista permite añadir ideas, tacharlas y borrarlas con un único manejador.
 
 ### d) Ejercicio 5: expresiones regulares
 
 <img src="capturas/d-ej5-regex.png" alt="Comprobación de formatos y teléfonos ocultos" width="600">
 
-Se ven los formatos comprobados y los teléfonos reemplazados por asteriscos. Los campos incorrectos no cumplen la cantidad o el tipo de caracteres que pide su expresión.
+Se ven los formatos comprobados y los teléfonos reemplazados por asteriscos. La bandera `g` hace que `match()` encuentre todos los teléfonos (y devuelve `null` si no encuentra ninguno) y que `replace()` los oculte todos; sin `g`, solo se obtiene o sustituye la primera coincidencia.
 
 ### e) Ejercicio 6: preferencias en cookies
 

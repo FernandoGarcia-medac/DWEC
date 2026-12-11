@@ -228,7 +228,7 @@ const REGLAS = {
   dni: /^[0-9]{8}[A-Z]$/i,
   cp: /^(0[1-9]|[1-4][0-9]|5[0-2])[0-9]{3}$/,
   telefono: /^[6789][0-9]{8}$/,
-  matricula: /^[0-9]{4} ?[B-DF-HJ-NP-TV-Z]{3}$/i,
+  matricula: /^[0-9]{4} ?[BCDFGHJKLMNPRSTVWXYZ]{3}$/i,
   correo: /^[^@\s]+@[^@\s]+\.[A-Z]{2,}$/i
 };
 
