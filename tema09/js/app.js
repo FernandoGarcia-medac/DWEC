@@ -3,7 +3,7 @@
   Laboratorio de eventos.
 
   Cómo usar esta plantilla:
-  · El HTML ya está hecho. Escribe tu código donde pone TODO y, cuando termines, borra el TODO.
+  · El HTML contiene una tarjeta para cada ejercicio y el JavaScript añade su comportamiento.
   · Los eventos, con addEventListener. El atributo onclick y la propiedad .onclick solo salen
     en el ejercicio 1, para compararlos.
   · Flechas en los callbacks; declaración, function nombre() { ... }, para las funciones con nombre.
