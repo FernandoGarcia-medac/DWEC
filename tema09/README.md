@@ -38,7 +38,12 @@ Después de guardar mi nombre y seleccionar el tema oscuro, recargo la página y
 
 ## Reflexión
 
-El burbujeo permite que un evento suba desde el elemento pulsado hasta sus contenedores. Por eso puedo poner un solo manejador en la lista y atender también las ideas que añado después. `target` indica dónde empezó el clic y `currentTarget` qué elemento está ejecutando el manejador. Las expresiones regulares ayudan a comprobar formatos en el navegador, pero esas comprobaciones se pueden saltar, así que un servidor también tendría que validar los datos. En cookies guardaría preferencias sencillas, como el tema y el nombre de saludo. No guardaría contraseñas ni información privada en ellas.
+El burbujeo hace que el clic suba desde el elemento pulsado por sus contenedores.  
+Así puedo dejar un manejador en la lista y atender también las ideas que añado después.  
+`target` señala dónde empezó el clic; `currentTarget`, qué manejador se está ejecutando.  
+Una expresión regular en el navegador no basta, porque se puede saltar y el servidor también debe validar.  
+En una cookie guardaría preferencias sencillas, como el tema o el nombre para el saludo.  
+No guardaría contraseñas ni información privada en una cookie.
 
 ## Fuentes
 
